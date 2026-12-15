@@ -1,0 +1,29 @@
+# Python / Backend
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.db
+*.sqlite
+*.sqlite3
+
+# RAG local index cache (rebuilt automatically on startup)
+backend/rag/.faiss_index/
+
+# Environment secrets
+.env
+backend/.env
+frontend/.env
+
+# Frontend / Node
+frontend/node_modules/
+frontend/dist/
+.vite/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

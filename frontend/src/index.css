@@ -1,0 +1,281 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background-color: #FAF6EE;
+    color: #0D2419;
+  }
+}
+
+/* Custom Leaflet marker, tile & popup polish */
+.leaflet-container {
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  border-radius: 1rem;
+  z-index: 1;
+}
+
+.leaflet-container img,
+.leaflet-pane img {
+  max-width: none !important;
+  max-height: none !important;
+}
+
+.sancharam-marker {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 11px;
+  border: 2.5px solid #ffffff;
+  box-shadow: 0 4px 12px rgba(13, 36, 25, 0.35);
+}
+
+.sancharam-poi-marker {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  background-color: #57534E;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 11px;
+  border: 2px solid #FFFDF9;
+  box-shadow: 0 3px 8px rgba(13, 36, 25, 0.3);
+}
+
+.sancharam-hub-marker {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.5rem;
+  background-color: #0D2419;
+  color: #F6AD7B;
+  font-weight: 700;
+  font-size: 11px;
+  padding: 0 6px;
+  border: 2px solid #ffffff;
+  box-shadow: 0 4px 12px rgba(13, 36, 25, 0.4);
+}
+
+/* Movie-like Cartoon Travel Keyframes */
+@keyframes cartoonBusBounce {
+  0%, 100% {
+    transform: translateY(0px) rotate(-0.8deg);
+  }
+  50% {
+    transform: translateY(-5px) rotate(0.9deg);
+  }
+}
+
+@keyframes cartoonBusDrive {
+  0% {
+    transform: translateX(-40px);
+  }
+  50% {
+    transform: translateX(35px);
+  }
+  100% {
+    transform: translateX(-40px);
+  }
+}
+
+@keyframes cartoonTrainGlide {
+  0% {
+    transform: translateX(-280px);
+  }
+  100% {
+    transform: translateX(720px);
+  }
+}
+
+@keyframes cartoonPlaneArc {
+  0% {
+    transform: translate(-90px, 28px) rotate(-10deg);
+  }
+  50% {
+    transform: translate(240px, -16px) rotate(2deg);
+  }
+  100% {
+    transform: translate(620px, 14px) rotate(10deg);
+  }
+}
+
+@keyframes cartoonBoatFloat {
+  0%, 100% {
+    transform: translateX(-14px) translateY(0px) rotate(-2deg);
+  }
+  50% {
+    transform: translateX(18px) translateY(-3px) rotate(2deg);
+  }
+}
+
+@keyframes cartoonSteamPuff {
+  0% {
+    opacity: 0.9;
+    transform: translate(0px, 0px) scale(0.7);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-22px, -26px) scale(1.7);
+  }
+}
+
+@keyframes cartoonWheelSpin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes cartoonCloudDrift {
+  0% {
+    transform: translateX(-18px);
+  }
+  50% {
+    transform: translateX(18px);
+  }
+  100% {
+    transform: translateX(-18px);
+  }
+}
+
+@keyframes cartoonRoadDash {
+  0% {
+    stroke-dashoffset: 0;
+  }
+  100% {
+    stroke-dashoffset: -48;
+  }
+}
+
+@keyframes cartoonNoteFloat {
+  0% {
+    opacity: 0;
+    transform: translateY(10px) scale(0.75) rotate(-10deg);
+  }
+  30% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-44px) scale(1.15) rotate(14deg);
+  }
+}
+
+@keyframes cartoonLetterJump {
+  0%, 100% {
+    transform: translateY(0px) scale(1);
+  }
+  40% {
+    transform: translateY(-8px) scale(1.07);
+  }
+  65% {
+    transform: translateY(2px) scale(0.97);
+  }
+}
+
+@keyframes cartoonSunPulse {
+  0%, 100% {
+    transform: scale(1) rotate(0deg);
+  }
+  50% {
+    transform: scale(1.08) rotate(8deg);
+  }
+}
+
+@keyframes miniTrackLoop {
+  0% {
+    transform: translateX(-38px);
+  }
+  100% {
+    transform: translateX(64px);
+  }
+}
+
+.animate-cartoon-bus {
+  animation: cartoonBusBounce 0.52s ease-in-out infinite;
+  transform-origin: center;
+}
+
+.animate-cartoon-bus-cruise {
+  animation: cartoonBusDrive 4.2s ease-in-out infinite;
+}
+
+.animate-cartoon-train {
+  animation: cartoonTrainGlide 4.4s linear infinite;
+}
+
+.animate-cartoon-plane {
+  animation: cartoonPlaneArc 4.5s ease-in-out infinite;
+}
+
+.animate-cartoon-boat {
+  animation: cartoonBoatFloat 3.4s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.animate-cartoon-steam {
+  animation: cartoonSteamPuff 1.2s ease-out infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.animate-cartoon-wheel {
+  animation: cartoonWheelSpin 0.75s linear infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.animate-cartoon-cloud {
+  animation: cartoonCloudDrift 6s ease-in-out infinite;
+}
+
+.animate-cartoon-road {
+  animation: cartoonRoadDash 0.55s linear infinite;
+}
+
+.animate-cartoon-note-1 {
+  animation: cartoonNoteFloat 1.8s ease-out infinite;
+}
+
+.animate-cartoon-note-2 {
+  animation: cartoonNoteFloat 2.1s ease-out 0.6s infinite;
+}
+
+.animate-cartoon-sun {
+  animation: cartoonSunPulse 3s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.animate-mini-vehicle {
+  animation: miniTrackLoop 2.8s linear infinite;
+}
+
+.cartoon-letter {
+  display: inline-block;
+  animation: cartoonLetterJump 1.05s ease-in-out infinite;
+}
+
+@keyframes gentlePulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.6;
+  }
+}
+
+.animate-gentle-pulse {
+  animation: gentlePulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
